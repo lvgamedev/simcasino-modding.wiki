@@ -36,3 +36,5 @@ More on tiling later (We need to make some nice images first, please standby - y
 Lastly chose a preview image for your custom item - this needs to be a 256x256px PNG file and will be shown in the respective lists (i.e. picture list or the build menu).
 
 Once all the things are entered and no errors remain hit the "Create" button, the game will create the necessary data to store your item and reload mods so you can use it immediately :)
+
+Check out the guide on how to [Publish](Uploading-Custom-Content-using-the-in-game-Editor) your content to share your item on the Steam Workshop!
