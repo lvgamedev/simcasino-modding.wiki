@@ -6,7 +6,7 @@
  ### [Home Page](https://github.com/lvgamedev/simcasino-modding/wiki)
 
 
-### [IN-GAME-EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki)
+### [IN-GAME-EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR)
 -  [Floors](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR#Floors)
 -  [Walls](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR#Walls)
 -  [Pictures](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR#Pictures)
