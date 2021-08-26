@@ -7,9 +7,9 @@
 
 
 ### [IN-GAME EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki)
--  [Floors](https://github.com/lvgamedev/simcasino-modding/wiki/#Floors)
--  [Walls](https://github.com/lvgamedev/simcasino-modding/wiki/#Walls)
--  [Pictures](https://github.com/lvgamedev/simcasino-modding/wiki/Basics-of-modding#Pictures)
--  [Upload-to-Workshop](https://github.com/lvgamedev/simcasino-modding/wiki#Upload-to-Workshop)
+-  [Floors](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME EDITOR#Floors)
+-  [Walls](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME EDITOR#Walls)
+-  [Pictures](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME EDITOR#Pictures)
+-  [Upload-to-Workshop](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME EDITOR#Upload-to-Workshop)
 ### [MAIN EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki)
 
