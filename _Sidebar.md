@@ -11,7 +11,7 @@
 -  [Walls](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR#Walls)
 -  [Pictures](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR#Pictures)
 -  [Upload-to-Workshop](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR#Upload-to-Workshop)
-### [MAIN-EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki/MAIN-EDITOR)
+### [MAIN EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki/MAIN-EDITOR)
 -  [Floors](https://github.com/lvgamedev/simcasino-modding/wiki/MAIN-EDITOR#Floors)
 -  [Walls](https://github.com/lvgamedev/simcasino-modding/wiki/MAIN-EDITOR#Walls)
 -  [Pictures](https://github.com/lvgamedev/simcasino-modding/wiki/MAIN-EDITOR#Pictures)
