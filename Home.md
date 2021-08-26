@@ -9,7 +9,7 @@ We have  2 mod editors in game for that ,
 a easy
 [IN GAME EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki/IN-GAME-EDITOR)
 and a more complex
-[MAIN-EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki/MAIN-EDITOR)  
+[MAIN EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki/MAIN-EDITOR)  
 You will find the editors in the Sim Casino game,    the In-game editor you find at your floors/walls/pictures , there is a + , with that you start the in-game editor , 
 the main editor you can find in the Sim Casino main menu ,  under  Mods , click on that   „New Mod“  and then the editor starts.
 For more details just check out the sidebar (on the right side) , there are guides for both editors , for each mod type .
