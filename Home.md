@@ -5,7 +5,7 @@
 
 Check out how to create a custom item:
 
-We have  2 mod editors in game , 
+We have  2 mod editors in game for that , 
 a easy
 [IN-GAME EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki)   
 and a more complex
