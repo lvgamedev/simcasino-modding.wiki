@@ -1,1 +1,0 @@
-Here you find the guide for the In-Game editor 
