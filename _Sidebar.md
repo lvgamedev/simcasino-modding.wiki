@@ -1,4 +1,4 @@
-![](https://i.imgur.com/WvEkGFF.png)
+
 
 ## SimCasino Modding Wiki
  
