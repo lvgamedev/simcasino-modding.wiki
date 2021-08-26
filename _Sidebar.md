@@ -9,5 +9,4 @@
 ### [GUIDE: IN-GAME EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki)
 
 ### [GUIDE: MAIN EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki)
--  [How to do Floors](https://github.com/lvgamedev/simcasino-modding/wiki/GUIDE: MAIN EDITOR#How to do Floors)
 
