@@ -6,7 +6,7 @@
 Check out how to create a custom item:
 
 We have  2 mod editors in game , 
-a easy  			[GUIDE: IN-GAME EDITOR]   
+a easy  			[GUIDE: IN-GAME EDITOR](https://github.com/lvgamedev/simcasino-modding/wiki)   
 and a more complex  	[GUIDE: MAIN EDITOR] ( Guide for MAIN Editor)  
 You will find the editors in the Sim Casino game,    the In-game editor you find at your floors/walls/pictures , there is a + , with that you start the in-game editor , 
 the main editor you can find in the Sim Casino main menu ,  under  Mods , click on that   „New Mod“  and then the editor starts.
