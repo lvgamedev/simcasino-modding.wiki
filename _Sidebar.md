@@ -1,3 +1,3 @@
-![]https://imgur.com/WvEkGFF
+![](https://imgur.com/WvEkGFF)
 
 Sidebar
