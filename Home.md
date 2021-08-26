@@ -1,4 +1,4 @@
-# Welcome to the simcasino-modding wiki!
+# Welcome to the simcasino-modding wiki!     (in work at moment)
 
 ## 101 of creating a custom item
 
