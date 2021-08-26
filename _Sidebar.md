@@ -1,3 +1,7 @@
 ![](https://i.imgur.com/WvEkGFF.png)
 
-Sidebar
+## SimCasino Modding Wiki
+ 
+ 
+ ### [Home Page](https://github.com/lvgamedev/simcasino-modding/wiki)
+
