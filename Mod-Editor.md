@@ -17,7 +17,7 @@ To edit an existing mod find the mod in the mod list and click "Edit Mod" in the
 
 ## Project vs. Mods folder
 
-In SimCasino any mod editing will happen in the Porject folder, this folder is intended for mods while they're being worked on and will not be loaded by the game beyond showing them in the mod list. After creating or editing a mod you can update it by copying it over to the Mod folder - to do so either manually copy the folder over and override any existing files or edit the mod and click the "Copy to Mods folder" button in the bottom right.
+In SimCasino any mod editing will happen in the Project folder, this folder is intended for mods while they're being worked on and will not be loaded by the game beyond showing them in the mod list. After creating or editing a mod you can update it by copying it over to the Mod folder - to do so either manually copy the folder over and override any existing files or edit the mod and click the "Copy to Mods folder" button in the bottom right.
 
 Note that mods will generally reload automatically but some systems are not set up to reload at runtime (Code mods for example), for these mods to take effect you may need to restart the game!
 
