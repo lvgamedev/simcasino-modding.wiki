@@ -24,16 +24,16 @@ The Type field now specifies what type of custom content you want to create, you
 
 The Grouping field only applies to Floors and Paints, with it you describe in what group your item will later be found. Select the most fitting (e.g. creating a Floor that is wooden you'd select the "(Floor) Wooden" group.
 
-Chose an Image; you can either paste the path into the input or just click the "..." button; it'll open a file browser dialog for you. Chose the file you want to use - be sure to the image fits the Requirements!
+Chose an Image; you can either paste the path into the input or just click the "..." button; it'll open a file browser dialog for you. Chose the file you want to use. The editor will auto resize your pictures, and even auto-generate an icon!
 
-* Pictures require an image size of 1024x1024 px and has to be a PNG file.
-* Floors and Paints must also be images of size 1024x1024 px and also need to be PNG files.
+* We recommend an image size of 1024x1024 px and has to be a PNG file. All images are converted to this size, so a matching size will be closer to what you will see in game.
+* We recommend Floors and Paints are of size 1024x1024 px and also need to be PNG files.
 
 Once you've added an image go ahead and give your item a name. While most characters would work as an item name please note that they need to be savable as a filename (meaning some characters will be blocked like ":").
 
 More on tiling later (We need to make some nice images first, please standby - you're free to experiment with the sliders tho).
 
-Lastly chose a preview image for your custom item - this needs to be a 256x256px PNG file and will be shown in the respective lists (i.e. picture list or the build menu).
+Lastly chose a preview image for your custom item if you don't want to use the automatic one - any picture you import will be converted to 256x256px and will be shown in the respective lists (i.e. picture list or the build menu). It must be PNG.
 
 Once all the things are entered and no errors remain hit the "Create" button, the game will create the necessary data to store your item and reload mods so you can use it immediately :)
 
