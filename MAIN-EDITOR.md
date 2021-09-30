@@ -1,1 +1,0 @@
-here you find a guide for the Main editor :
